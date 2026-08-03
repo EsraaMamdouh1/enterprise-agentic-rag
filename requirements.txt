@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+langchain
+langchain-core
+langchain-groq
+langchain-google-genai
+langgraph
+qdrant-client
+sqlalchemy
+python-dotenv
